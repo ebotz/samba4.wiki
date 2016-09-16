@@ -1,4 +1,4 @@
-#!/bin/bash
+`#!/bin/bash
 
 # /etc/bin/dhcp-dyndns.sh
 
@@ -161,4 +161,4 @@ else
     logger "DHCP-DNS Update succeeded"
 fi
 
-exit ${result}
+exit ${result}`
